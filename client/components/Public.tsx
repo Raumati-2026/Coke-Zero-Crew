@@ -16,6 +16,7 @@ export default function Public() {
   })
 
   const handleCountrySelect = (selectedOption) => {
+    console.log(selectedOption)
     setSelectedCountry({
       label: selectedOption.label,
       value: selectedOption.value,

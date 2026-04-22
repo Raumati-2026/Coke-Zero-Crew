@@ -11,7 +11,7 @@ export async function getAdvice() {
 
 export async function getCountry(countryCode, year) {
   const response = await request.get(
-    `https://date.nager.at/api/v3/PublicHolidays/${year}/${countryCode}`,
+    `${rootURL}/Public-Holidays/${year}/${countryCode}`,
   )
   return response.body
 }

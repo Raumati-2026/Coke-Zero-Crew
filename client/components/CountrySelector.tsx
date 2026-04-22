@@ -57,7 +57,10 @@ export default function CountrySelector({
         <ul>
           {filteredOptions.length > 0 ? (
             filteredOptions.map((option) => (
-              <li key={option.value} onClick={() => handleOptionClick(option)}>
+              <li
+                key={option.value}
+                onMouseDown={() => handleOptionClick(option)}
+              >
                 {option.label}
               </li>
             ))

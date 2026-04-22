@@ -28,7 +28,7 @@ function App() {
       <hr />
       <Public />
       <hr />
-      <RandomWikiFacts />
+
       <hr />
       <GetMeme />
     </div>
